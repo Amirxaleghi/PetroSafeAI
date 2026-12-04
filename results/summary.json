@@ -1,0 +1,233 @@
+{
+  "selected": {
+    "name": "selected_yolo11m_800",
+    "weight_sha256": "69f698233f4e9607d97892d0fcdae657f6deda3f030628740c26d31adc3666f4",
+    "imgsz": 800,
+    "thresholds": {
+      "Helmet": 0.45,
+      "No_Helmet": 0.4
+    },
+    "precision_floor_met": {
+      "Helmet": true,
+      "No_Helmet": true
+    },
+    "matching_iou": 0.5,
+    "predict_nms_iou": 0.7,
+    "max_det": 300,
+    "source": "HHW and warehouse validation only",
+    "selection_rule": "HHW no-helmet recall drop at most 2 percentage points vs recalibrated baseline; then prioritize both-domain NH precision floor 90%, worst-domain recall or F2 fallback; helmet secondary"
+  },
+  "results": {
+    "valid": {
+      "images": 1404,
+      "operating_points": [
+        {
+          "class_name": "Helmet",
+          "threshold": 0.45,
+          "tp": 3671,
+          "fp": 189,
+          "fn": 215,
+          "precision": 0.9510362694300518,
+          "recall": 0.9446731857951621,
+          "f2": 0.9459389816532674
+        },
+        {
+          "class_name": "No_Helmet",
+          "threshold": 0.4,
+          "tp": 1268,
+          "fp": 139,
+          "fn": 71,
+          "precision": 0.9012082444918266,
+          "recall": 0.9469753547423451,
+          "f2": 0.9374537926955493
+        }
+      ],
+      "ap": {
+        "precision": 0.9462337138691427,
+        "recall": 0.9381088584749724,
+        "mAP50": 0.9691010382831461,
+        "mAP50_95": 0.6935258634691261,
+        "per_class": {
+          "Helmet": {
+            "precision": 0.9629499876918975,
+            "recall": 0.9405558414822439,
+            "AP50": 0.9804383338219406,
+            "AP50_95": 0.7034943539441258
+          },
+          "No_Helmet": {
+            "precision": 0.9295174400463878,
+            "recall": 0.9356618754677007,
+            "AP50": 0.9577637427443516,
+            "AP50_95": 0.6835573729941268
+          }
+        },
+        "speed_ms": {
+          "preprocess": 0.1451150327618526,
+          "inference": 4.8741806111111226,
+          "loss": 0.005621345444705576,
+          "postprocess": 0.7812163604062321
+        }
+      }
+    },
+    "warehouse_valid": {
+      "images": 153,
+      "operating_points": [
+        {
+          "class_name": "Helmet",
+          "threshold": 0.45,
+          "tp": 95,
+          "fp": 10,
+          "fn": 7,
+          "precision": 0.9047619047619048,
+          "recall": 0.9313725490196079,
+          "f2": 0.925925925925926
+        },
+        {
+          "class_name": "No_Helmet",
+          "threshold": 0.4,
+          "tp": 132,
+          "fp": 7,
+          "fn": 10,
+          "precision": 0.9496402877697842,
+          "recall": 0.9295774647887324,
+          "f2": 0.9335219236209333
+        }
+      ],
+      "ap": {
+        "precision": 0.8811820586025381,
+        "recall": 0.8876059946514001,
+        "mAP50": 0.8687111775032696,
+        "mAP50_95": 0.5302545283961699,
+        "per_class": {
+          "Helmet": {
+            "precision": 0.8471286970316096,
+            "recall": 0.8627450980392157,
+            "AP50": 0.8187730353276419,
+            "AP50_95": 0.4947347133759744
+          },
+          "No_Helmet": {
+            "precision": 0.9152354201734666,
+            "recall": 0.9124668912635845,
+            "AP50": 0.9186493196788975,
+            "AP50_95": 0.5657743434163651
+          }
+        },
+        "speed_ms": {
+          "preprocess": 0.8733754313735974,
+          "inference": 6.072385856206738,
+          "loss": 0.0069914640632120955,
+          "postprocess": 0.9018524967472498
+        }
+      }
+    },
+    "test": {
+      "images": 706,
+      "operating_points": [
+        {
+          "class_name": "Helmet",
+          "threshold": 0.45,
+          "tp": 1820,
+          "fp": 100,
+          "fn": 95,
+          "precision": 0.9479166666666666,
+          "recall": 0.9503916449086162,
+          "f2": 0.9498956158663883
+        },
+        {
+          "class_name": "No_Helmet",
+          "threshold": 0.4,
+          "tp": 684,
+          "fp": 63,
+          "fn": 42,
+          "precision": 0.9156626506024096,
+          "recall": 0.9421487603305785,
+          "f2": 0.9367296631059984
+        }
+      ],
+      "ap": {
+        "precision": 0.9357537125984334,
+        "recall": 0.9460091060138531,
+        "mAP50": 0.9740587296702234,
+        "mAP50_95": 0.7007024793416285,
+        "per_class": {
+          "Helmet": {
+            "precision": 0.9468049880561457,
+            "recall": 0.9498694516971279,
+            "AP50": 0.979686741235045,
+            "AP50_95": 0.7034684172961969
+          },
+          "No_Helmet": {
+            "precision": 0.9247024371407212,
+            "recall": 0.9421487603305785,
+            "AP50": 0.9684307181054019,
+            "AP50_95": 0.6979365413870601
+          }
+        },
+        "speed_ms": {
+          "preprocess": 0.2610609759196022,
+          "inference": 3.835105781874605,
+          "loss": 0.005869065163037562,
+          "postprocess": 0.7968667351277932
+        }
+      }
+    },
+    "warehouse_test": {
+      "images": 72,
+      "operating_points": [
+        {
+          "class_name": "Helmet",
+          "threshold": 0.45,
+          "tp": 65,
+          "fp": 2,
+          "fn": 1,
+          "precision": 0.9701492537313433,
+          "recall": 0.9848484848484849,
+          "f2": 0.9818731117824774
+        },
+        {
+          "class_name": "No_Helmet",
+          "threshold": 0.4,
+          "tp": 47,
+          "fp": 3,
+          "fn": 12,
+          "precision": 0.94,
+          "recall": 0.7966101694915254,
+          "f2": 0.8216783216783217
+        }
+      ],
+      "ap": {
+        "precision": 0.9037820767909945,
+        "recall": 0.9242661074993193,
+        "mAP50": 0.9259760873760212,
+        "mAP50_95": 0.5104730739686606,
+        "per_class": {
+          "Helmet": {
+            "precision": 0.8759065292048801,
+            "recall": 0.9242424242424242,
+            "AP50": 0.9090389757031092,
+            "AP50_95": 0.5242375775050401
+          },
+          "No_Helmet": {
+            "precision": 0.9316576243771089,
+            "recall": 0.9242897907562142,
+            "AP50": 0.9429131990489333,
+            "AP50_95": 0.49670857043228145
+          }
+        },
+        "speed_ms": {
+          "preprocess": 4.180431652773425,
+          "inference": 5.714342166659965,
+          "loss": 0.007341111098766204,
+          "postprocess": 1.220240430534937
+        }
+      }
+    }
+  },
+  "notes": [
+    "Test sets previously reported; not fresh blind tests. Selection does not use test metrics.",
+    "Warehouse training/validation/test originate from one fixed-camera video. Adaptation is not independent site generalization.",
+    "A fresh labeled oil-and-gas site/camera test is required.",
+    "Precision floor not guaranteed; fallback explicitly flagged.",
+    "Unknown/occluded heads require human review; absence of detection is not compliance."
+  ]
+}

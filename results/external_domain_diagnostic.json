@@ -1,0 +1,108 @@
+{
+  "weight_sha256": "69f698233f4e9607d97892d0fcdae657f6deda3f030628740c26d31adc3666f4",
+  "dataset_doi": "10.5281/zenodo.17698258",
+  "settings": {
+    "imgsz": 800,
+    "thresholds": {
+      "Helmet": 0.45,
+      "No_Helmet": 0.4
+    },
+    "nms_iou": 0.7,
+    "match_iou": 0.5
+  },
+  "results": {
+    "port_valid": {
+      "images": 350,
+      "ground_truth": {
+        "Helmet": 370,
+        "No_Helmet": 2658
+      },
+      "operating_points": [
+        {
+          "class_name": "Helmet",
+          "threshold": 0.45,
+          "tp": 176,
+          "fp": 224,
+          "fn": 194,
+          "precision": 0.44,
+          "recall": 0.4756756756756757,
+          "f2": 0.46808510638297873
+        },
+        {
+          "class_name": "No_Helmet",
+          "threshold": 0.4,
+          "tp": 1534,
+          "fp": 275,
+          "fn": 1124,
+          "precision": 0.8479823106688779,
+          "recall": 0.5771256583897667,
+          "f2": 0.6165099268547544
+        }
+      ],
+      "diagnostic_ap": {
+        "method": "custom 101-point interpolated AP, confidence-greedy IoU matching, not identical to Ultralytics val",
+        "mAP50": 0.459850537309459,
+        "mAP50_95": 0.1409092625516726,
+        "per_class": {
+          "Helmet": {
+            "AP50": 0.2729769546315429,
+            "AP50_95": 0.05178279131820822
+          },
+          "No_Helmet": {
+            "AP50": 0.6467241199873751,
+            "AP50_95": 0.23003573378513695
+          }
+        }
+      }
+    },
+    "port_test": {
+      "images": 509,
+      "ground_truth": {
+        "Helmet": 505,
+        "No_Helmet": 4199
+      },
+      "operating_points": [
+        {
+          "class_name": "Helmet",
+          "threshold": 0.45,
+          "tp": 228,
+          "fp": 299,
+          "fn": 277,
+          "precision": 0.43263757115749524,
+          "recall": 0.4514851485148515,
+          "f2": 0.44758539458186103
+        },
+        {
+          "class_name": "No_Helmet",
+          "threshold": 0.4,
+          "tp": 2420,
+          "fp": 354,
+          "fn": 1779,
+          "precision": 0.8723864455659697,
+          "recall": 0.5763276970707312,
+          "f2": 0.6182933060807358
+        }
+      ],
+      "diagnostic_ap": {
+        "method": "custom 101-point interpolated AP, confidence-greedy IoU matching, not identical to Ultralytics val",
+        "mAP50": 0.4616859442293024,
+        "mAP50_95": 0.14528306435424793,
+        "per_class": {
+          "Helmet": {
+            "AP50": 0.24438661878219153,
+            "AP50_95": 0.04573287859838106
+          },
+          "No_Helmet": {
+            "AP50": 0.6789852696764133,
+            "AP50_95": 0.24483325011011484
+          }
+        }
+      }
+    }
+  },
+  "notes": [
+    "Separate domain-shift diagnostic with the same released weight and fixed thresholds.",
+    "Augmented source with possible correlated scenes; not an independent site trial.",
+    "Custom AP is not directly comparable with Ultralytics AP."
+  ]
+}

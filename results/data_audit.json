@@ -1,0 +1,23 @@
+{
+  "archive_sha256": "f506db54ad03383ee1a4b1afaba36bddbd3348b45c6076940d1f9838cffb2b96",
+  "original_train_json_sha256": "c480109e2555978453592cd6a91dfd95ae38f1f57223edc7f9879d1d8ea99c8d",
+  "base_train": 4847,
+  "warehouse_unique": 570,
+  "warehouse_repetitions": 2,
+  "warehouse_boxes": {
+    "Helmet": 480,
+    "No_Helmet": 248
+  },
+  "rejected": [],
+  "warehouse_frame_range": [
+    1,
+    570
+  ],
+  "notes": [
+    "Repeat warehouse training images intentionally; not independent observations",
+    "Warehouse validation frames 581\u2013733 and test 744\u2013815 from same video",
+    "No original files changed; exact duplicate filtering is not scene independence"
+  ],
+  "training_entries": 5987,
+  "unique_training_images": 5417
+}

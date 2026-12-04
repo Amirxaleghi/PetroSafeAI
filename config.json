@@ -1,0 +1,18 @@
+{
+  "name": "selected_yolo11m_800",
+  "weight_sha256": "69f698233f4e9607d97892d0fcdae657f6deda3f030628740c26d31adc3666f4",
+  "imgsz": 800,
+  "thresholds": {
+    "Helmet": 0.45,
+    "No_Helmet": 0.4
+  },
+  "precision_floor_met": {
+    "Helmet": true,
+    "No_Helmet": true
+  },
+  "matching_iou": 0.5,
+  "predict_nms_iou": 0.7,
+  "max_det": 300,
+  "source": "HHW and warehouse validation only",
+  "selection_rule": "HHW no-helmet recall drop at most 2 percentage points vs recalibrated baseline; then prioritize both-domain NH precision floor 90%, worst-domain recall or F2 fallback; helmet secondary"
+}

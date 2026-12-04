@@ -1,0 +1,3 @@
+# License notice (publication checklist)
+
+Ultralytics YOLO11 code and pretrained/fine-tuned weights are subject to Ultralytics licensing terms: https://www.ultralytics.com/license and https://github.com/ultralytics/ultralytics. The intended release is AGPL-3.0. Before publishing, the owner must confirm authority to distribute the work, obtain any necessary institutional/co-author approval, and add the complete official GNU Affero General Public License v3.0 text as `LICENSE` (GitHub provides a template). Do not publish the weights until these checks are complete. Consult Ultralytics for a separate enterprise license if closed-source use is required. Dataset licensing is separate; see DATA.md.

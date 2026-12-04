@@ -23,6 +23,20 @@ The system supports image, video, and real-time webcam inference, providing a re
 
 PetroSafeAI is a research prototype and is not a certified industrial safety system.
 
+## Detection Examples
+
+The following images demonstrate actual inference results generated using the released PetroSafeAI v1.0.0 model.
+
+| Helmet Detection | No Helmet Detection |
+|:---:|:---:|
+| ![Helmet Detection](examples/helmet_detection.jpg) | ![No Helmet Detection](examples/no_helmet_detection.jpg) |
+| Three helmeted heads detected | One head without a safety helmet detected |
+| Confidence: 0.88, 0.90, 0.89 | Confidence: 0.83 |
+
+These examples illustrate multi-object detection and both supported detection classes in construction-related scenes.
+
+Displayed confidence scores represent individual predictions, not overall model accuracy. These qualitative examples do not constitute independent performance validation.
+
 ## Key Features
 
 - YOLO11m-based object detection

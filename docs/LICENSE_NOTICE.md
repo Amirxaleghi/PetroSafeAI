@@ -1,3 +1,24 @@
-# License notice (publication checklist)
+# License Notice
 
-Ultralytics YOLO11 code and pretrained/fine-tuned weights are subject to Ultralytics licensing terms: https://www.ultralytics.com/license and https://github.com/ultralytics/ultralytics. The intended release is AGPL-3.0. Before publishing, the owner must confirm authority to distribute the work, obtain any necessary institutional/co-author approval, and add the complete official GNU Affero General Public License v3.0 text as `LICENSE` (GitHub provides a template). Do not publish the weights until these checks are complete. Consult Ultralytics for a separate enterprise license if closed-source use is required. Dataset licensing is separate; see DATA.md.
+PetroSafeAI v1.0.0 is released under the GNU Affero General Public License v3.0 (AGPL-3.0).
+
+The complete license text is provided in the [LICENSE](../LICENSE) file.
+
+## Ultralytics Licensing
+
+PetroSafeAI uses the Ultralytics YOLO11 architecture and fine-tuned model weights. Ultralytics software and models are subject to their applicable licensing terms.
+
+- https://www.ultralytics.com/license
+- https://github.com/ultralytics/ultralytics
+
+Users must comply with the applicable AGPL-3.0 obligations. Alternative proprietary licensing arrangements may require an Ultralytics Enterprise License.
+
+## Dataset Licensing
+
+Dataset files are not included in this repository. The original datasets remain subject to their respective licenses and attribution requirements.
+
+See [Data and Attribution](DATA.md) for additional information.
+
+## Research Status
+
+PetroSafeAI is a research prototype and is not a certified industrial safety system. Independent site-specific validation is required before operational deployment.

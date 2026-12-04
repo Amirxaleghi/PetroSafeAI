@@ -29,7 +29,7 @@ The following images demonstrate actual inference results generated using the re
 
 | Helmet Detection | No Helmet Detection |
 |:---:|:---:|
-| ![Helmet Detection](examples/helmet_detection.jpg) | ![No Helmet Detection](examples/no_helmet_detection.jpg) |
+| ![Helmet Detection](examples/helmetdetection.jpg) | ![No Helmet Detection](examples/nohelmetdetection.jpg) |
 | Three helmeted heads detected | One head without a safety helmet detected |
 | Confidence: 0.88, 0.90, 0.89 | Confidence: 0.83 |
 

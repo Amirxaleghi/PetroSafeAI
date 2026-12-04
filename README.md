@@ -3,6 +3,7 @@
 **Deep Learning-Based Safety Helmet Detection for Industrial Environments**
 
 ![Version](https://img.shields.io/badge/Version-v1.0.0-blue)
+[![Tests](https://github.com/Amirxaleghi/PetroSafeAI/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Amirxaleghi/PetroSafeAI/actions/workflows/tests.yml)
 ![Model](https://img.shields.io/badge/Model-YOLO11m-orange)
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
 ![Framework](https://img.shields.io/badge/Framework-PyTorch-red)

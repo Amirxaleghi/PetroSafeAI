@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model checkpoints
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Datasets and downloads
+downloads/
+dataset/
+dataset_final/
+dataset_final_staging/
+
+# Generated outputs
+outputs/
+outputs_final/
+predictions/
+runs/
+
+# Local test media
+/test.jpg
+/test2.jpg
+/test.mp4
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
